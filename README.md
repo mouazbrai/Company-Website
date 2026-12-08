@@ -3,6 +3,8 @@
 A clean, responsive corporate website built with **HTML5** and **Bootstrap 5**.  
 This project represents a fictional company, **Northbridge Consulting**, and serves as a demonstration of a professional business landing page.
 
+**Live Demo:** https://mouazbrai.github.io/Company-Website/
+
 > **Note:** Northbridge Consulting is a fictional company created for demonstration purposes. All names, contact details, and content are placeholders.
 
 ## Overview
